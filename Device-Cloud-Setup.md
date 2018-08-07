@@ -5,7 +5,7 @@ We will be using Google IoT core as the device cloud. Setting up the device clou
 * Navigate  to [cloud console](https://console.cloud.google.com) and click 'Click Try For Free'
 * Select region, accept ToS and Click “start my free trial”
 
-## 1. Project Creation
+## 2. Project Creation
 * Go to the dashboard and create a new project
 
 ![](https://github.com/MicrochipTech/22085_IOT7_Masters2018/raw/master/Docs/WikiImages/002-createProject.jpg)
@@ -14,7 +14,7 @@ We will be using Google IoT core as the device cloud. Setting up the device clou
 
 ![](https://github.com/MicrochipTech/22085_IOT7_Masters2018/raw/master/Docs/WikiImages/003-EnterProjectName.png)
 
-## 1. Registry creation
+## 3. Registry creation
 * Once project is created,  navigate to "IoT Core"
 
 ![](https://github.com/MicrochipTech/22085_IOT7_Masters2018/raw/master/Docs/WikiImages/004-searchIoTCore.jpg)
